@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 'Close Milestone'
-        uses: "WyriHaximus/github-action-close-milestone@master"
+        uses: "WyriHaximus/github-action-close-milestone@0030854ee85e24c9f469a965aa19904a2fd0108b" # master
         if: github.event.pull_request.milestone.number > 0 && github.event.pull_request.merged == true && contains(github.event.pull_request.labels.*.name, 'New Version')
         with:
           number: ${{ github.event.pull_request.milestone.number }}
